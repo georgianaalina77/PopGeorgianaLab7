@@ -13,7 +13,7 @@ public partial class ListEntryPage : ContentPage
     {
         base.OnAppearing();
 
-        ListView.ItemsSource = await App.Database.GetShopListsAsync();
+        listView.ItemsSource = await App.Database.GetShopListsAsync();
     }
 
     async void OnShopListAddedClicked(object sender, EventArgs e)
