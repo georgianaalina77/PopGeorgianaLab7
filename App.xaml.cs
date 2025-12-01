@@ -25,7 +25,7 @@ LocalApplicationData), "ShoppingList.db3"));
         {
             InitializeComponent();
 
-            MainPage = new AppShell();
+            MainPage = new NavigationPage(new AppShell());
         }
     }
 }
